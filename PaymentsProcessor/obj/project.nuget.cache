@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "MglXg7J+1JL/icDgGsmpwW1CM/j0x7GhSDvRonWVmg9UaR+iBFTgRAU7WZ9v0nEJge1oOFDyS5fOe15J6GYzVQ==",
+  "success": true,
+  "projectFilePath": "/Users/thapeloseema/Desktop/Kafka_Projects/dotnet-order-service/PaymentsProcessor/PaymentsProcessor.csproj",
+  "expectedPackageFiles": [
+    "/Users/thapeloseema/.nuget/packages/confluent.kafka/2.1.0/confluent.kafka.2.1.0.nupkg.sha512",
+    "/Users/thapeloseema/.nuget/packages/librdkafka.redist/2.1.0/librdkafka.redist.2.1.0.nupkg.sha512",
+    "/Users/thapeloseema/.nuget/packages/system.memory/4.5.0/system.memory.4.5.0.nupkg.sha512"
+  ],
+  "logs": []
+}

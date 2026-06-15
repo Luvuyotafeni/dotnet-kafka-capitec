@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "in3OJeC7WKsU9GiV18oM9YCN83H8+oApykr+IDGFDmey4e7NyktxgVmwOWkp2FgyIkm/MA9NDkX4kLWGuV70Dw==",
+  "success": true,
+  "projectFilePath": "/Users/thapeloseema/Desktop/Kafka_Projects/dotnet-order-service/OrderProducer/OrderProducer.csproj",
+  "expectedPackageFiles": [
+    "/Users/thapeloseema/.nuget/packages/confluent.kafka/2.1.0/confluent.kafka.2.1.0.nupkg.sha512",
+    "/Users/thapeloseema/.nuget/packages/librdkafka.redist/2.1.0/librdkafka.redist.2.1.0.nupkg.sha512",
+    "/Users/thapeloseema/.nuget/packages/system.memory/4.5.0/system.memory.4.5.0.nupkg.sha512"
+  ],
+  "logs": []
+}
